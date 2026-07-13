@@ -90,7 +90,7 @@ The Firebase js SDK has become very useful in version 9, with [optimizations tha
 
 ### How to Use
 
-Please look at [firebase.ts](https://github.com/TeXmeijin/vite-react-ts-tailwind-starter/blob/main/src/lib/firebase.ts).
+Please look at [firebase.ts](https://github.com/cocode09/vite-react-ts-tailwind-starter/blob/main/src/lib/firebase.ts).
 
 There you will find a set of utility functions to manipulate Firebase for the environment in which the Emulator is used.
 
@@ -104,10 +104,4 @@ Please read: https://prettier.io/docs/en/integrating-with-linters.html.
 
 # ToDo
 
-- [x] install and set up [TailwindCSS/JIT](https://github.com/tailwindlabs/tailwindcss-jit) see this [PR](https://github.com/TeXmeijin/vite-react-ts-tailwind-starter/pull/1)
-
----
-
-### Support me!
-
-<a href="https://www.buymeacoffee.com/meijin" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+- [x] install and set up [TailwindCSS/JIT](https://github.com/tailwindlabs/tailwindcss-jit) see this [PR](https://github.com/cocode09/vite-react-ts-tailwind-starter/pull/1)
